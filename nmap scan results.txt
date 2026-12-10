@@ -1,0 +1,43 @@
+Nmap Scan Results
+=================
+
+Target IP: 10.0.2.15
+Operating System: Kali Linux
+Scanner: Nmap 7.95
+
+Command 1:
+nmap 10.0.2.15
+
+Result:
+Host is up.
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+----------------------------------------
+
+Command 2:
+nmap -sV 10.0.2.15
+
+Result:
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh  OpenSSH 10.0p2 Debian 5 (protocol 2.0)
+
+----------------------------------------
+
+Command 3:
+sudo nmap -O 10.0.2.15
+
+Result:
+Host is up.
+22/tcp open ssh
+OS Detection: Linux
+Network Distance: 0 hops
+
+Security Recommendations:
+- Use strong passwords or SSH keys.
+- Disable root login if unnecessary.
+- Keep OpenSSH updated.
+- Restrict SSH access using firewall rules.
+
+Author:
+Mariam Sayed Ewis
